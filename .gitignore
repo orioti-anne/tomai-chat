@@ -1,0 +1,24 @@
+__pycache__/
+*.py[cod]
+*$py.class
+
+venv/
+.venv/
+env/
+
+.DS_Store
+Thumbs.db
+.idea/
+
+.env
+.env.*
+
+*.log
+
+# MLX model weights — README 참고하여 변환/다운로드
+tomai_v4_mlx/*.safetensors
+tomai_v4_mlx/tokenizer.json
+
+# 백업/임시 파일
+*.bak
+data/*.bak_fix
