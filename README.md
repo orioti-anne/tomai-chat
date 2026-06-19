@@ -33,4 +33,8 @@ pip install -r requirements.txt   # 또는 tomai_server.py 상단 의존성 참�
 python tomai_server.py
 ```
 
-서버는 기본적으로 `:8003` 포트에서 `/chat` 엔드포인트를 제공합니다.
+## 서비스 연동
+
+별도의 공개 엔드포인트는 없으며, 내부 전용(localhost) 서버입니다.
+[tomAI 웹서버](https://github.com/orioti-anne/tomai)가 [tomai.orioti.com/chat](https://tomai.orioti.com/chat)에서
+이 서버로 내부 프록시 요청을 전달하는 구조입니다.
