@@ -38,3 +38,16 @@ python tomai_server.py
 별도의 공개 엔드포인트는 없으며, 내부 전용(localhost) 서버입니다.
 [tomAI 웹서버](https://github.com/orioti-anne/tomai)가 [tomai.orioti.com/chat](https://tomai.orioti.com/chat)에서
 이 서버로 내부 프록시 요청을 전달하는 구조입니다.
+
+## 운영 상태 (맥미니, 2026-07-09 기준)
+
+이 서버를 구동하는 launchd 서비스 `com.tomai.server`는 현재 🔴 **비활성**입니다.
+tomai.orioti.com이 아직 실사용자가 없는 대기 상태라, 메모리 확보 차원에서 정지해 둔 상태입니다
+([tomAI 웹서버](https://github.com/orioti-anne/tomai)는 계속 응답하며, `/chat` 프록시만 비활성).
+
+**재활성화**:
+```bash
+launchctl load ~/Library/LaunchAgents/com.tomai.server.plist
+```
+
+전체 맥미니 서비스 현황은 [orioti-hq/docs/INFRA-MACMINI.md](https://github.com/orioti-anne/orioti-hq/blob/main/docs/INFRA-MACMINI.md) 참조.
